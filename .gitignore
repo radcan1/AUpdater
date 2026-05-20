@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build output (build.sh writes the .app to the Desktop, not the repo,
+# but ignore these in case anyone builds in-tree)
+*.app/
+build/
+*.swiftmodule
+*.o
+*.dia
+
+# Editor / IDE
+.idea/
+*.xcuserstate
+xcuserdata/
+*.swp
